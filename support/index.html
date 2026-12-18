@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>JuiceMojo — Support</title>
-  <meta name="description" content="Get help with JuiceMojo: contact support, manage your Premium subscription, and find answers to common questions." />
+  <title>Juice &amp; Smoothie Mojo — Support</title>
+  <meta name="description" content="Get help with Juice &amp; Smoothie Mojo: contact support, manage your Premium subscription, and find answers to common questions." />
+  <link rel="icon" href="https://northendlinkapps.github.io/assets/icon-256.png" />
   <style>
     :root {
-      --bg: #0b0f1a;
-      --card: #141a2b;
+      --bg: #0b1220;
+      --card: #141c2d;
       --ink: #e9eef9;
       --muted: #98a3bd;
-      --brand: #5b86ff;
-      --brand-soft: #18223f;
-      --accent: #ffd23f;
-      --line: #283150;
+      --brand: #22c55e;
+      --accent: #4ade80;
+      --line: #263049;
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
@@ -29,12 +29,12 @@
     .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
     .hero {
       text-align: center;
-      padding: 64px 22px 52px;
-      background: radial-gradient(120% 100% at 50% 0%, #1a2550 0%, var(--bg) 70%);
+      padding: 60px 22px 48px;
+      background: radial-gradient(120% 100% at 50% 0%, #133524 0%, var(--bg) 70%);
       border-bottom: 1px solid var(--line);
     }
-    .hero .logo { font-size: 56px; line-height: 1; }
-    .hero h1 { font-size: 2rem; margin: 14px 0 6px; letter-spacing: -0.02em; }
+    .hero img { width: 88px; height: 88px; border-radius: 22%; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+    .hero h1 { font-size: 2rem; margin: 16px 0 6px; letter-spacing: -0.02em; }
     .hero p { margin: 0 auto; max-width: 520px; color: var(--muted); font-size: 1.05rem; }
     main { padding: 40px 0 56px; }
     .card {
@@ -49,19 +49,19 @@
     h3:first-of-type { margin-top: 4px; }
     p { margin: 6px 0; }
     .muted { color: var(--muted); }
-    a { color: var(--brand); }
+    a { color: var(--accent); }
     .contact-btn {
       display: inline-block;
       background: var(--brand);
-      color: #fff !important;
+      color: #06140b !important;
       text-decoration: none;
       padding: 13px 22px;
       border-radius: 11px;
-      font-weight: 600;
+      font-weight: 700;
       margin-top: 8px;
     }
-    ul { padding-left: 1.15rem; margin: 8px 0; }
-    li { margin: 6px 0; }
+    ul { padding-left: 1.15rem; margin: 8px 0; color: var(--muted); }
+    li { margin: 4px 0; }
     footer {
       text-align: center;
       padding: 28px 22px 52px;
@@ -74,39 +74,62 @@
 </head>
 <body>
   <header class="hero">
-    <div class="logo" aria-hidden="true">🍋</div>
-    <h1>JuiceMojo Support</h1>
-    <p>We're here to help you juice smarter.</p>
+    <img src="https://northendlinkapps.github.io/assets/icon-256.png" alt="Juice &amp; Smoothie Mojo app icon" />
+    <h1>Juice &amp; Smoothie Mojo Support</h1>
+    <p>We're here to help you make better juices and smoothies.</p>
   </header>
 
   <main class="wrap">
     <div class="card">
       <h2>Contact us</h2>
       <p class="muted">Have a question, found a bug, or need help with your subscription? Email us and we'll get back to you as soon as we can.</p>
-      <a class="contact-btn" href="mailto:northendlinkapps@gmail.com?subject=JuiceMojo%20Support">Email northendlinkapps@gmail.com</a>
-      <p class="muted" style="margin-top:14px;">You can also reach us from the in-app contact form: open <strong>Profile → Contact / Messages</strong> in JuiceMojo.</p>
+      <a class="contact-btn" href="mailto:northendlinkapps@gmail.com?subject=Juice%20%26%20Smoothie%20Mojo%20Support">Email northendlinkapps@gmail.com</a>
+      <p class="muted" style="margin-top:14px;">You can also reach us from inside the app: open <strong>Profile → Contact us</strong>.</p>
     </div>
 
     <div class="card">
       <h2>Frequently asked questions</h2>
 
-      <h3>Do I need an account to use JuiceMojo?</h3>
-      <p class="muted">No. Tap “Continue as guest” on the welcome screen to use the juice builder, saved recipes, and the fridge features without an account. Creating an account (Sign in with Apple or email) lets you keep your data across devices and is required to purchase Premium.</p>
+      <h3>Do I need an account?</h3>
+      <p class="muted">No. The app opens straight into a guest session — the builder, your saved recipes, the Juice Picker and My Fridge all work without signing up. Creating an account (Sign in with Apple, or a username and password) keeps your recipes safe and in sync across devices, and is needed to buy Premium. When you register, the app offers to move the recipes from your guest session into the new account.</p>
+
+      <h3>Does it work with my juicer or blender?</h3>
+      <p class="muted">Yes. Pick <strong>Juice</strong> or <strong>Smoothie</strong> at the top of the builder, then your machine: a slow (cold-press) or centrifugal juicer, or a high-speed, standard, personal or stick blender. Yield, texture and freshness follow the machine you pick. Smoothies start from a liquid base (for example almond milk or coconut water) and show macros — energy, protein, carbs, sugar, fiber and fat — and how thick and creamy the blend is.</p>
+
+      <h3>Where did the recipes in my library come from?</h3>
+      <p class="muted">Those are starters we add on first launch so you have something to make right away: 12 juices — two for each goal (Detox &amp; Cleanse, Immunity Booster, Glow &amp; Beauty, Energy &amp; Kickstart, Heart &amp; Endurance, Digestion &amp; Gut) — and 4 smoothies. Every starter is a normal recipe: edit it, scale it, favourite it, or delete it like anything you built yourself.</p>
+
+      <h3>How do I favourite or delete a recipe?</h3>
+      <p class="muted">Tap the star on a recipe to add it to <strong>My go-to juices</strong>, which sits at the top of your recipes. To delete, swipe a recipe row to the left and tap Delete — you get a confirmation before anything is removed.</p>
+
+      <h3>What's free, and what does Premium add?</h3>
+      <p class="muted">The app is free to use. Free includes:</p>
+      <ul>
+        <li>the juice and smoothie builder with nutrition, taste and cost per glass</li>
+        <li>18 saved recipes in total — the 16 starters plus two of your own</li>
+        <li>1 pressed juice or smoothie tracked at a time</li>
+        <li>1 Juice Picker recipe every 14 days</li>
+        <li>the first recipe of each category in the Recipe Library</li>
+      </ul>
+      <p class="muted">Premium raises the limits to 100 saved recipes, 100 tracked at once and up to 50 Juice Picker recipes a day, and unlocks the whole Recipe Library, the shopping list and recipe export.</p>
 
       <h3>How do I manage or cancel my Premium subscription?</h3>
-      <p class="muted">JuiceMojo Premium is an auto-renewing subscription billed through your Apple ID. To manage or cancel it, open <strong>Settings → [your name] → Subscriptions</strong> on your iPhone, or go to <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>. Cancelling stops the next renewal; you keep Premium until the current period ends.</p>
+      <p class="muted">Premium is an auto-renewing monthly or yearly subscription billed through your Apple ID. To manage or cancel it, open <strong>Settings → [your name] → Subscriptions</strong> on your iPhone or iPad, or go to <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>. Cancelling stops the next renewal; you keep Premium until the current period ends.</p>
 
       <h3>I paid for Premium but it isn't showing up.</h3>
-      <p class="muted">Open the paywall (Profile → Upgrade to Premium) and tap <strong>Restore Purchases</strong>, then make sure you're signed in with the same Apple ID used for the purchase. If it still doesn't appear, email us and include the Apple ID email used.</p>
+      <p class="muted">Open the paywall (Profile → Upgrade to Premium) and tap <strong>Restore Purchases</strong>, and make sure you're signed in with the same Apple ID you bought it with. If it still doesn't appear, email us and include that Apple ID's email address.</p>
 
-      <h3>Can I try JuiceMojo for free?</h3>
-      <p class="muted">Yes. The core app — the juice builder, nutrition breakdown, saved recipes, and Empty the Fridge — is free to use, no account required. Premium is an optional paid subscription that raises the limits — up to 50 AI recipes per day, 100 saved recipes, 100 concurrent brews — and adds per-ingredient overrides and recipe export.</p>
+      <h3>How does the shopping list work?</h3>
+      <p class="muted">The shopping list is part of Premium. On a recipe, tap the cart next to an ingredient — or <strong>Add all ingredients</strong> / <strong>Add missing ingredients</strong> — and it lands on your list. If you keep <strong>My Fridge</strong> up to date, only what you don't already have at home is added.</p>
 
       <h3>How do I delete my account and data?</h3>
-      <p class="muted">You can permanently delete your account directly from the <strong>Profile</strong> screen in the app, or by emailing us. Deletion removes your account identifiers, email, configurations, and saved recipes from our active databases.</p>
+      <p class="muted">You can permanently delete your account from the <strong>Profile</strong> screen in the app, or by emailing us. Deletion removes your account identifiers, email, configurations and saved recipes from our active databases.</p>
 
-      <h3>What languages does JuiceMojo support?</h3>
-      <p class="muted">English, German, Spanish, French, Italian, Norwegian, and Portuguese.</p>
+      <h3>What are the messages in my Profile?</h3>
+      <p class="muted">Profile has a <strong>Messages</strong> inbox for notes we send you — the welcome message on your first launch and the occasional service announcement. It is one-way: to write to us, use <strong>Contact us</strong> on the same screen, or email us.</p>
+
+      <h3>What languages does the app support?</h3>
+      <p class="muted">English, German, Spanish, French, Italian, Norwegian and Portuguese.</p>
     </div>
 
     <div class="card">
@@ -116,7 +139,7 @@
   </main>
 
   <footer>
-    © 2026 Northend Link · <a href="https://northendlinkapps.github.io/juicemojo-legal/">Privacy Policy</a> · <a href="mailto:northendlinkapps@gmail.com">northendlinkapps@gmail.com</a>
+    © 2026 Northend Link · <a href="https://apps.apple.com/app/id6774589373">App Store</a> · <a href="https://northendlinkapps.github.io/juicemojo-legal/">Privacy Policy</a> · <a href="mailto:northendlinkapps@gmail.com">northendlinkapps@gmail.com</a>
   </footer>
 </body>
 </html>
