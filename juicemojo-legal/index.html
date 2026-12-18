@@ -95,7 +95,7 @@
   <header class="hero">
     <div class="logo" aria-hidden="true">🍋</div>
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: June 3, 2026</div>
+    <div class="updated">Last updated: December 18, 2026</div>
   </header>
 
   <div class="wrap">
@@ -133,12 +133,28 @@
           our secure database (Azure SQL), including custom ingredient yields, ingredient prices
           (internally stored in USD), category memberships, cleaning difficulties, customized recipe
           yields, and your language and theme preferences.</li>
-        <li><strong>Recipes and Brewing History:</strong> We store the custom recipes you create,
-          alongside historical snapshots of your active and completed juicing rounds (batches) so they
-          remain unaffected by future catalog updates.</li>
+        <li><strong>Recipes and Pressed-Juice History:</strong> We store the custom recipes you create,
+          which juices you have marked as favourites, and historical snapshots of your active and
+          completed juicing rounds (batches) so they remain unaffected by future catalog updates. When
+          your account (or guest session) is first created we also add a set of starter recipes to it;
+          they are ordinary recipes from that point on, and you can edit or delete them like any other.</li>
+        <li><strong>Challenge Participation:</strong> If you join an in-app challenge (such as the
+          January Challenge), we store the track you picked, which days you marked as made (with your
+          local date), whether daily challenge reminders are on, and &mdash; only if you choose to give
+          one &mdash; how each drink tasted (a one-tap rating). Challenge reminders are local
+          notifications scheduled on your device; we do not send push notifications.</li>
+        <li><strong>App Usage Events:</strong> We record a small set of first-party usage events (for
+          example, finishing onboarding, opening the subscription screen, or joining a challenge),
+          each with your user identifier, a timestamp and a few non-personal details such as the
+          screen it came from. We use them only to understand and improve the app; they are never
+          shared with advertisers or used to track you across other apps or websites.</li>
         <li><strong>Messages You Send Us:</strong> If you contact us through the in-app contact form
           or messaging feature, we store the content of those messages so we can respond and provide
           support.</li>
+        <li><strong>Messages We Send You:</strong> The app has an in-app inbox (Profile → Messages) that
+          we use for welcome messages and occasional service announcements. We store each message
+          together with the account it was sent to and the time you first opened it, so the app can show
+          what is unread and so we do not send you the same message twice.</li>
         <li><strong>AI Usage Records:</strong> Each time you use an AI feature, we record a usage entry
           containing the AI provider used, the outcome, processing time, a timestamp, and your user and
           device identifiers. We use this strictly to enforce usage quotas, detect abuse, and monitor
@@ -158,6 +174,8 @@
           current currency exchange rates.</li>
         <li>Synchronizing your saved recipes across multiple devices when you are securely logged in.</li>
         <li>Enforcing free-tier limits and preventing abuse of our service.</li>
+        <li>Showing your challenge progress, streaks, medals, summary and favourite drinks, and, in
+          aggregated form, choosing which recipes to keep in future challenges.</li>
       </ul>
       <p class="note">
         A Note on Nutritional Data: All nutrition calculations, vitamin profiles, and dietary metrics
@@ -174,7 +192,7 @@
         described below.
       </p>
 
-      <h3>AI-Generated Recipes ("Empty the Fridge" and AI Suggestions)</h3>
+      <h3>AI-Generated Recipes (the "Juice Picker" and "Empty the Fridge")</h3>
       <p>
         When you trigger the app's AI features, we send the information needed to generate a recipe to
         one of our AI processing providers (such as <strong>Anthropic Claude</strong>,
@@ -182,17 +200,18 @@
         include:
       </p>
       <ul>
-        <li>the list of ingredients you select and your target juice volume (ml);</li>
-        <li>your taste preferences (such as sweetness and sourness levels), preferred juicer type, and
-          the number of ingredients; and</li>
+        <li>the ingredients you select and their amounts ("Empty the Fridge"), or the juice category,
+          main ingredient, or mood you pick (the Juice Picker);</li>
+        <li>your taste preferences (the sour and sweet levels you set), how many ingredients you asked
+          for, and your target juice volume (ml); and</li>
         <li>your selected display language, so the recipe is returned in that language.</li>
       </ul>
       <blockquote>
         <p><strong>Important:</strong> We <strong>never</strong> transmit your name, email address,
           account identifier, or device identifier to these AI providers. The app does not offer a
           free-text prompt &mdash; you generate recipes only by choosing from predefined options
-          (ingredients, categories, taste preferences, and volume), so no free-form text you type is
-          ever sent to an AI provider.</p>
+          (ingredients, categories, moods, taste preferences, and volume), so no free-form text you type
+          is ever sent to an AI provider.</p>
       </blockquote>
       <p>
         Processing by these providers is also governed by their own privacy policies and API terms of
@@ -247,11 +266,13 @@
 
       <h2>7. Data Retention</h2>
       <ul>
-        <li><strong>Account, profile, configuration, and recipe data</strong> is retained for as long as
+        <li><strong>Account, profile, configuration, recipe and challenge data</strong> is retained for as long as
           your account exists, and is deleted when you delete your account (see Section 8).</li>
         <li><strong>Technical logs and AI usage records</strong> are retained for a limited period needed
           for troubleshooting, reliability monitoring, and abuse prevention, after which they are deleted
           or anonymized.</li>
+        <li><strong>App usage events</strong> are deleted after 180 days, or earlier when you delete your
+          account.</li>
         <li><strong>Guest data</strong> that is never linked to a permanent account may be removed after a
           period of inactivity.</li>
       </ul>
@@ -266,8 +287,8 @@
         In strict compliance with Apple's app guidelines, you also hold the <strong>absolute right to
         delete your user account permanently</strong>. You can initiate a complete account erasure directly
         from the Profile screen within the app, or by contacting us. Upon deletion, your account
-        identifiers, email address (if any), custom configurations, and all saved recipes are removed
-        permanently from our active databases.
+        identifiers, email address (if any), custom configurations, challenge progress and ratings, usage
+        events, and all saved recipes are removed permanently from our active databases.
       </p>
       <p>
         If you are located in the European Economic Area or the United Kingdom, you also have the right to
