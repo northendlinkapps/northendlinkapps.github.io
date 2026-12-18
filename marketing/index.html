@@ -6,8 +6,9 @@
   <title>Juice &amp; Smoothie Mojo — Juice &amp; smoothies, made your way</title>
   <meta name="description" content="Build juices and smoothies ingredient by ingredient, see vitamins, macros and cost per glass as you mix, and start with 12 juices and 4 smoothies. Free, no account needed." />
   <link rel="icon" href="https://northendlinkapps.github.io/assets/icon-256.png" />
-  <!-- Images (app icon, screenshots) live in the Pages repo under /assets/; they are the App Store set,
-       downscaled from _release/screenshots/final/. -->
+  <!-- Images (app icon, screenshots) are served from the Pages repo's /assets/; the source is
+       _release/assets/ (icon from mobile/assets/icon.png, screenshots downscaled to 480 px from
+       _release/screenshots/final/*-6.9-final.png). -->
   <style>
     :root {
       --bg: #0b1220;
@@ -90,6 +91,27 @@
     .feature .ico { font-size: 30px; }
     .feature h3 { margin: 12px 0 6px; font-size: 1.1rem; }
     .feature p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .challenge {
+      background: radial-gradient(100% 120% at 50% 0%, #133524 0%, #0e1626 75%);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .challenge .tag {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 12px;
+      padding: 4px 12px;
+      border: 1px solid var(--brand);
+      border-radius: 999px;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .challenge .grid { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 900px) { .challenge .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 540px) { .challenge .grid { grid-template-columns: 1fr; } }
     .pricing {
       background: #0e1626;
       border-top: 1px solid var(--line);
@@ -141,7 +163,37 @@
     </div>
   </section>
 
-  <section style="padding-top: 8px;">
+  <section class="challenge">
+    <div class="wrap">
+      <span class="tag">New · 1–31 January</span>
+      <h2>30 Days of Juice &amp; Smoothies</h2>
+      <p class="lead">A free January challenge in the app: pick a track and get a new recipe every day, from 1 to 31 January.</p>
+      <div class="grid">
+        <div class="feature">
+          <div class="ico">🥕</div>
+          <h3>Pick your track</h3>
+          <p>Juice, Smoothie, or Juice &amp; Smoothie. Each day unlocks a new recipe with real amounts, nutrition and cost per glass.</p>
+        </div>
+        <div class="feature">
+          <div class="ico">🏆</div>
+          <h3>Streaks and medals</h3>
+          <p>Tap “I made it” to tick off the day, build your streak and collect medals — from your first glass to all 31 days.</p>
+        </div>
+        <div class="feature">
+          <div class="ico">😋</div>
+          <h3>Find your favourites</h3>
+          <p>Rate each drink with one tap and see what your month added up to: glasses, fruit &amp; veg and vitamins.</p>
+        </div>
+        <div class="feature">
+          <div class="ico">⏰</div>
+          <h3>A gentle reminder</h3>
+          <p>One reminder at 9:00 on days you haven't made yet — easy to switch off in Profile. Free, and no account needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 64px;">
     <div class="wrap">
       <h2>Everything you need to juice and blend well</h2>
       <p class="lead">16 recipes are waiting the moment you open the app — then rebuild, tweak, see the numbers, and pour.</p>
