@@ -6,6 +6,7 @@
   <title>Juice &amp; Smoothie Mojo — Juice &amp; smoothies, made your way</title>
   <meta name="description" content="Build juices and smoothies ingredient by ingredient, see vitamins, macros and cost per glass as you mix, and start with 12 juices and 4 smoothies. Free, no account needed." />
   <link rel="icon" href="https://northendlinkapps.github.io/assets/icon-256.png" />
+  <meta name="apple-itunes-app" content="app-id=6774589373" />
   <!-- Images (app icon, screenshots) are served from the Pages repo's /assets/; the source is
        _release/assets/ (icon from mobile/assets/icon.png, screenshots downscaled to 480 px from
        _release/screenshots/final/*-6.9-final.png). -->
@@ -285,5 +286,15 @@
   <footer>
     © 2026 Northend Link · <a href="https://northendlinkapps.github.io/juicemojo-legal/">Privacy Policy</a> · <a href="https://northendlinkapps.github.io/support">Support</a> · <a href="mailto:northendlinkapps@gmail.com">northendlinkapps@gmail.com</a>
   </footer>
+  <script>
+    // App Store campaign attribution: ?ct=pin-web on this page becomes ct=pin-web on the
+    // App Store link (ASC → Analytics → Campaigns). No ct means a visit straight to the page.
+    (function () {
+      var ct = (new URLSearchParams(location.search).get('ct') || 'web').toLowerCase();
+      if (!/^[a-z0-9-]{1,40}$/.test(ct)) ct = 'web';
+      var url = 'https://apps.apple.com/app/apple-store/id6774589373?pt=128903330&ct=' + ct + '&mt=8';
+      document.querySelectorAll('a.cta').forEach(function (a) { a.href = url; });
+    })();
+  </script>
 </body>
 </html>
